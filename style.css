@@ -1,0 +1,297 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: #142cc6;
+    color: white;
+    padding: 20px;
+    top: 0;
+    background-image: url(https://i.pinimg.com/1200x/5f/8a/3e/5f8a3ea5951a33201da5a51bb0744b5b.jpg);
+
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #23de39;
+}
+
+.hero {
+    text-align: center;
+    padding: 10px 20px;
+    background: linear-gradient(rgb(71, 8, 230), rgb(192, 34, 240), rgb(215, 22, 64));
+    color: white;
+
+}
+
+.hero-inner {
+    text-align: center;
+}
+
+.btn {
+    background: #1246ae;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #54ca1d;
+}
+
+section {
+    padding: 50px;
+}
+
+img {
+    width: 150px;
+    border-radius: 5%;
+    box-shadow: 0 0 10px rgb(100, 100, 100);
+}
+
+.skill {
+    margin: 10px 0;
+}
+
+.skill-bar {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.skill-bar div {
+    height: 100%;
+    background: #2357a9;
+}
+
+.section-alt {
+    background: #f4f4f4;
+}
+
+.site-footer {
+    background: #142cc6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.site-footer a {
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.site-footer a:hover {
+    color: #2ac525;
+}
+
+article {
+    margin-bottom: 30px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.about-grid img {
+    width: 300px;
+}
+
+.section {
+    padding: 50px;
+}
+
+.section-head {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.eyebrow {
+    color: #142cc6;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #666;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.mini-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.mini-list li {
+    padding: 8px 0;
+    color: #333;
+}
+
+.skills-card {
+    margin-top: 40px;
+}
+
+.card.projet-card {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgb(10, 10, 10);
+}
+
+.card.projet-card img {
+    width: 100%;
+    border-radius: 1px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.timeline {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.timeline li {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: white;
+    border-left: 4px solid #142cc6;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.timeline h3 {
+    margin-top: 0;
+    color: #142cc6;
+}
+
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-grid img {
+        width: 100%;
+    }
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgb(100, 100, 100);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 1px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.contact {
+    background: #f4f4f4;
+    padding: 50px;
+    text-align: center;
+}
+
+.contact a {
+    color: #142cc6;
+    text-decoration: none;
+    font-size: 18px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.contact a:hover {
+    color: #2ac525;
+}
+
+#contact {
+    text-align: center;
+}
+
+#contact form {
+    display: inline-block;
+    text-align: left;
+    margin-top: 20px;
+}
+
+#contact label {
+    display: flex;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+#contact input,
+#contact select,
+#contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contact button {
+    background: #142cc6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#contact button:focus {
+    background: #2ac525;
+}
+
+section#contact {
+    background: #f4f4f4;
+    padding: 50px;
+    text-align: center;
+}
+
+section#contact a {
+    color: #142cc6;
+    text-decoration: none;
+    font-size: 18px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+section#contact a:hover {
+    color: #2ac525;
+}
+
+h3 {
+    font-family: SN Pro, sans-serif;
+}

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon porfolio--Papa Maniang NIANG</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allura&family=Caveat:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Papa Maniang NIANG</h1>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">A propos</a>
+            <a href="#projets-réseaux">Projets Réseaux</a>
+            <a href="#projets-web">Projets Web</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section id="accueil" class="hero">
+            <div class="hero">
+                <h2>Papa Maniang NIANG</h2>
+                <p>Technicien Réseau en formation, motivé et passionné par les réseaux, branchements, sécurité
+                    et systémes.</p>
+                <div class="container hero-inner">
+                    <a href="#projets-réseaux" class="btn">Voir mes projets</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="apropos" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">A propos</p>
+                    <h1>Qui suis-je ?</h1>
+                    <p class="section-subtitle"></p>
+
+                </div>
+                <div class="about-grid">
+                    <img src="./image/moi.png" alt="Photo de Papa Maniang NIANG">
+
+                    <p>Je suis étudiant en Télécommunications et Réseaux à ESTM Dakar. Je developpe et test mes
+                        compétences
+                        en
+                        administration
+                        réseau, sécurité informatique et configuration des équipements CISCO.</p>
+                    <ul class="mini-list">
+                        <li><strong>Université:</strong> ESTM Dakar</li>
+                        <li><strong>Filière:</strong> Télécommunications et Réseaux</li>
+                        <li><strong>Année de formation:</strong> 2026</li>
+                    </ul>
+                </div>
+                <div class=" card skills-card">
+                    <h3>Compétences</h3>
+                    <div class="skill">
+                        <span>Administrateur réseau</span>
+                        <div class="skill-bar">
+                            <div style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>TCP/IP</span>
+                        <div class="skill-bar">
+                            <div style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Cisco IOS</span>
+                        <div class="skill-bar">
+                            <div style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>sécurité</span>
+                        <div class="skill-bar">
+                            <div style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Linux</span>
+                        <div class="skill-bar">
+                            <div style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>HTML/CSS</span>
+                        <div class="skill-bar">
+                            <div style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="projets-réseaux" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+
+                    <h1>Mes projets réseaux</h1>
+                    <p class="section-subtitle"><em>Projets détaillés avec le contexte, les principes et les
+                            technologies utilisées.</em>
+                    </p>
+                </div>
+                <div class="cards-grid">
+                    <article class="card projet-card">
+                        <img src="./image/config LAN.png" alt="configuration LAN">
+                        <div>
+                            <h3>Configuration LAN</h3>
+                            <p> TP: mise en place d'une topologie hiérarchique simple avec un switch central qui est
+                                relié à deux
+                                autres
+                                switchs, chacun distribuant la connexion à plusieurs PC.</p>
+                            <p><strong>Principes:</strong>Adressage IP, masque, DHCP, table ARP</p>
+                        </div>
+                    </article>
+                    <article class="card projet-card">
+                        <img src="./image/confil VLAN.png" alt="configuration VLAN">
+                        <div>
+                            <h3>Configuration VLAN</h3>
+                            <p> TP: mise en place de 3 VLAN (Direction, Compatibilité, Technique) avec configuration du
+                                trunk entre
+                                switchs.</p>
+                            <p><strong>Principes:</strong>802.1Q, routage inter-VLAN, trunk</p>
+                        </div>
+                    </article>
+                    <article class="card projet-card">
+                        <img src="./image/ping.jpeg" alt="ping">
+                        <div>
+                            <h3>Tests de connectivité</h3>
+                            <p>TP: tests de ping entre différents réseaux(10.7.30.4 et 10.7.30.77) pour vérifier la
+                                connectivité.</p>
+                            <p><strong>Principes:</strong>Ping, routage, table de routage, adresse IP</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="projets-web" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+
+                    <h1>Mes projets web</h1>
+                    <p class="section-subtitle"><em>Sites réalisés avec l'appuit du cours sur HTML et CSS.</em>
+                    </p>
+                </div>
+                <div class="cards-grid">
+                    <article class="card projet-card">
+                        <img src="./image/formulaire.png" alt="formulaire">
+                        <div>
+                            <h3>Formulaire de contact</h3>
+                            <p>Création d'un formulaire de contact avec validation des champs et envoi de messages et
+                                autres.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card projet-card">
+                        <img src="./image/ma page web.png" alt="page-web">
+                        <div>
+                            <h3>Une page web</h3>
+                            <p>Création d'une page web responsive avec HTML et CSS.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <section id="parcours" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+
+                    <h1>Mon parcours</h1>
+                    <p class="section-subtitle"><em>Un résumé de mon parcours académique et professionnel.</em></p>
+                </div>
+                <ul class="timeline">
+                    <li>
+                        <strong>
+                            <h3>2026 - Licence 1 en Télécommunications et Réseaux</h3>
+                        </strong>
+                        <p>Actuellement étudiant à l'ESTM Dakar, je me spécialise dans les réseaux, la sécurité
+                            informatique et la configuration des équipements CISCO.</p>
+                    </li>
+                    <li>
+                        <strong>
+                            <h3>2025 - Baccalauréat série S2</h3>
+                        </strong>
+                        <p>Obtention du baccalauréat série S2 avec mention, ce qui m'a permis d'intégrer l'ESTM
+                            Dakar pour poursuivre mes études en télécommunications et réseaux.</p>
+                    </li>
+                    <li>
+                        <strong>
+                            <h3>2020 - BFEM</h3>
+                        </strong>
+                        <p>Obtention du Brevet de Fin d'Études Moyennes (BFEM) avec mention, marquant le début de
+                            mon parcours académique.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form>
+                <label for="name">Nom:</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom" required> <br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Votre email" required> <br>
+
+                <label>Sujet</label>
+                <select>
+                    <option>Projet</option>
+                    <option>Stage</option>
+                    <option>Demande d'information</option>
+                    <option>Autre</option>
+                </select> <br>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" placeholder="Votre message" required></textarea> <br>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2024 Papa Maniang NIANG. Tous droits réservés.</p>
+            <a href="#accueil">Retour à l'accueil</a>
+        </div>
+    </footer>
+</body>
+
+</html>
